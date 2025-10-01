@@ -4,4 +4,4 @@ This is a simple website showcasing the artworks of Vincent van Gogh.
 It includes images and a layout to demonstrate basic web development skills.
 
 ## Live Demo
-[View the live site](https://github.com/Dhayakurian/website.git)
+[View the live site](https://dhayakurian.github.io/website/)
