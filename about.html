@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Vincent van Gogh</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .about {
+      margin: 20px;
+    }
+
+    .about-content {
+      display: flex; /* Use flexbox for alignment */
+      overflow: hidden; /* Hide any overflow */
+    }
+
+    .bio-text {
+      flex: 1; /* Allow text to take available space */
+      padding-left: 20px; /* Space between image and text */
+      column-count: 2; /* Multi-column layout */
+      column-gap: 20px; /* Gap between columns */
+    }
+
+    img {
+      max-width: 150px; /* Set a max width for the image */
+      height: auto;
+      float: left; /* Float the image to the left */
+      margin-right: 20px; /* Space between the image and text */
+    }
+
+    .facts, .milestones {
+      margin: 20px 0;
+    }
+
+    .feedback {
+      background-color: #f9f9f9;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+
+    footer {
+      text-align: center;
+      margin: 20px 0;
+      padding: 10px;
+      background-color: #f1f1f1;
+    }
+
+    .feedback label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    .feedback input, .feedback textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .feedback button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      background-color: #1e90ff;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .feedback button:hover {
+      background-color: #0056b3; /* Darker blue on hover */
+    }
+
+    /* Media Queries for Responsiveness */
+    @media (max-width: 768px) {
+      .about-content {
+        flex-direction: column; /* Stack the image and text vertically */
+        align-items: center; /* Center align content */
+      }
+
+      img {
+        float: none; /* Remove float on smaller screens */
+        max-width: 100%; /* Make the image responsive */
+        margin-right: 0; /* Remove right margin */
+      }
+
+      .bio-text {
+        column-count: 1; /* Single column on small screens */
+      }
+
+      nav {
+        display: flex; /* Display navigation in a row */
+        flex-direction: column; /* Stack links vertically */
+      }
+
+      nav a {
+        margin: 5px 0; /* Margin for links */
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.5rem; /* Smaller font size for smaller screens */
+      }
+
+      footer {
+        font-size: 0.8rem; /* Smaller font size in footer */
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>About Vincent van Gogh</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Van Gogh</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="about-content">
+      <img src="images/van-gogh-portrait.jpeg" alt="Vincent van Gogh Portrait">
+      <div class="bio-text">
+        <h2>Vincent van Gogh (1853 - 1890)</h2>
+        <p>Vincent van Gogh was a Dutch Post-Impressionist painter who is among the most famous and influential figures in Western art. He created about 2,100 artworks, including around 860 oil paintings, most of which were produced in the last two years of his life. His works include landscapes, still lifes, portraits, and self-portraits, characterized by bold colors and dramatic, impulsive brushwork.</p>
+        <p>Though he struggled with mental illness and poverty throughout his life, Van Gogh's artistic style had a profound influence on 20th-century art, especially with his expressive use of color and innovative techniques. Today, his paintings are some of the most expensive and widely recognized in the world.</p>
+      </div>
+    </div>
+
+    <section class="facts">
+      <h2>Interesting Facts about Van Gogh</h2>
+      <ul>
+        <li>Van Gogh only sold one painting during his lifetime.</li>
+        <li>He created over 2,100 artworks, including 860 oil paintings.</li>
+        <li>Van Gogh often used bold, vivid colors to express emotion.</li>
+        <li>He suffered from mental illness, which influenced his art.</li>
+        <li>Van Gogh was close to his brother Theo, who supported him financially and emotionally.</li>
+      </ul>
+    </section>
+
+    <!-- Key Milestones Section -->
+    <section class="milestones">
+      <h2>Key Milestones in Van Gogh's Life</h2>
+      <ul>
+        <li><strong>1853:</strong> Born in Zundert, Netherlands.</li>
+        <li><strong>1886:</strong> Moves to Paris, meets artists like Paul Gauguin and adopts bright, vivid colors.</li>
+        <li><strong>1888:</strong> Moves to Arles, France, where he creates some of his most famous works, including *Sunflowers* and *The Bedroom*.</li>
+        <li><strong>1889:</strong> Admitted to the asylum at Saint-Rémy, where he paints *The Starry Night*.</li>
+        <li><strong>1890:</strong> Dies in Auvers-sur-Oise, France, from a self-inflicted gunshot wound.</li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="feedback">
+  <h2>Feedback Form</h2>
+  <form action="submit_feedback.php" method="POST">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+    <label for="phone">Phone (optional):</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+    <label for="website">Website (optional):</label>
+    <input type="url" id="website" name="website" placeholder="Enter your website URL">
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="4" required placeholder="Your message"></textarea>
+
+    <label for="rating">Rate Us:</label>
+    <select id="rating" name="rating" required>
+      <option value="">Select a rating</option>
+      <option value="1">1 Star</option>
+      <option value="2">2 Stars</option>
+      <option value="3">3 Stars</option>
+      <option value="4">4 Stars</option>
+      <option value="5">5 Stars</option>
+    </select>
+
+    
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+</section>
+
+
+  <footer>
+    <p>&copy; 2024 Van Gogh Art Gallery</p>
+  </footer>
+</body>
+</html>
